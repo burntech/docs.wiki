@@ -4,6 +4,8 @@ _This is the [burntech 'docs' github repo](https://github.com/burntech/docs), wh
 
 It is really easy to [create a new wiki page](https://github.com/burntech/docs/wiki/_new) for whatever you are working on.
 
+[About BurnTech](https://github.com/burntech/docs/about)
+
 Projects
 --------
 
